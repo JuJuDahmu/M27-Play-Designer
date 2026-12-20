@@ -11,7 +11,7 @@ Design your own plays and playbooks for **Madden NFL 27 (PC)** and put them in t
 > **Offline only.** Mods made with this app are for offline modes — never use them online.
 
 ## Download
-Get the latest zip from **[Releases](../../releases/latest)**, then follow **[INSTALL.md](INSTALL.md)** (about 10 minutes, one time).
+Download **[M27-Play-Designer-win64.zip](../../releases/latest/download/M27-Play-Designer-win64.zip)** (always the newest version — the app keeps itself updated after that), then follow **[INSTALL.md](INSTALL.md)** (about 10 minutes, one time).
 
 The app ships with **no EA game files**: it builds everything from your own copy of Madden 27 (you export the playbooks folder with FootballEditor during setup).
 
