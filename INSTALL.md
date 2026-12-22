@@ -8,10 +8,11 @@ Offline only. Mods made with this app are for offline modes — never use them o
 3. **FootballEditor** — used once to export your game's playbook files.
 
 ## 1. Install the app
-1. Download `M27-Play-Designer-vX.Y.zip` from the latest Release on GitHub:
+1. Download `M27-Play-Designer-win64.zip` from the latest Release on GitHub:
    https://github.com/JuJuDahmu/M27-Play-Designer/releases/latest
 2. Right-click the zip → **Extract All…** → pick a folder (for example `C:\Games\M27 Play Designer`).
-3. Open the folder and double-click **M27 Play Designer.exe**.
+3. Check that you see both a **locales** and a **resources** folder. If one is missing, the zip didn't fully extract: do step 2 again.
+4. Open the folder and double-click **M27 Play Designer.exe**.
    - **"Windows protected your PC" / "Unknown publisher"** (blue SmartScreen box): this shows for apps that aren't code-signed (signing costs money every year). Click **More info** → **Run anyway**. You only see it the first time.
    - Only do this for the zip from the official GitHub Releases page above. Never run a copy someone re-uploaded somewhere else.
    - If your antivirus moves the .exe to quarantine: restore it and add the app folder as an exception. If you're unsure, scan the zip at virustotal.com first.
@@ -19,7 +20,7 @@ Offline only. Mods made with this app are for offline modes — never use them o
 ## 2. Export your playbook files (FootballEditor) — one time, about 15–30 minutes
 The app ships with **no EA game files**. It builds everything from your own copy of the game, so you export Madden's playbook files once.
 
-**Get the tools:** FootballEditor and Football Mod Manager are the Madden 27 PC mod tools. They're shared in the Madden PC modding Discord (not made by this app's maker). If you can't find them, open an issue on this app's GitHub page and ask.
+**Get the tools:** FootballEditor and Football Mod Manager come in one zip: https://github.com/Bowersrd/FootballAssetEditor_PublicRelease/releases/latest (download **FootballAssetEditor-…zip**, not the PluginSdk one). They're not made by this app's maker. Unzip it anywhere.
 
 1. **Open FootballEditor.** The first time, it asks for your game: pick `Madden27.exe` in your Madden NFL 27 install folder (EA app: usually `C:\Program Files\EA Games\Madden NFL 27`). The first load builds a cache — it can take 10–30 minutes. Let it finish.
 2. On the left, find the **Data Explorer** (the folder tree).
@@ -56,10 +57,16 @@ Run it again any time: **⚙ Settings → Run setup again**.
 4. Use the playbook in an **offline** mode.
 
 ## Updates
-When a new version is out, the home screen shows **Update available** → **Download**. Extract the new zip over the old folder (your playbooks and settings are kept).
+When a new version is out, the app asks you when you open it. Click **Restart now** to install it, or **Later** to wait. Your playbooks and settings are kept.
+
+If the update needs more game files, the app gets them from your export folder by itself.
+
+**DO NOT DELETE YOUR EXPORT FOLDER. THE APP NEEDS IT FOR UPDATES.**
 
 ## Problems?
 - "That folder doesn't have the playbooks export in it" → export the whole **playbooks** folder (step 2) and pick the folder you exported *into*.
 - "N game files are missing" → the listed folders weren't exported; export the playbooks folder again.
+- "ffmpeg.dll was not found" → the zip didn't fully extract, or the .exe was moved out by itself. Extract the whole zip again and open the app from that folder. Don't download ffmpeg from a website.
+- "That's your Madden saves folder" → pick the folder you exported into from FootballEditor, not Documents\Madden NFL 27.
 - Game crashes → turn off all mods except one, and report it with the playbook file (.json from your Designs folder).
 - **Report a problem** (Home or ⚙ Settings) copies the app version, recent errors and your last steps. Paste it into a GitHub issue and add what you were doing.
