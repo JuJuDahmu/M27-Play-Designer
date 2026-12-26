@@ -1,22 +1,24 @@
-# M27 Play Designer (Public Beta)
+# Gridiron Forge (Public Beta)
+*Used to be called M27 Play Designer.*
 
-Design your own plays and playbooks for **Madden NFL 27 (PC)** and put them in the game with one click.
+Design your own plays and playbooks for **Madden NFL 27** and **EA SPORTS College Football 27** on PC, and put them in the game.
 
-- Draw routes, motions, shifts, option routes, screens, run paths, RPOs and play-action
+- Draw routes (straight or round), motions, shifts, option routes, screens, run paths, RPOs and play-action
+- Copy plays from your game's own team playbooks and change them
 - Watch your play run against Cover 1/2/3/4 and get a report card for your playbook
-- Export builds a mod for **Football Mod Manager** plus your Madden playbook save
+- Export makes a mod for **Football Mod Manager** plus the playbook save for your game
 - Updates install from inside the app (signed, you choose when to restart)
 
-> **Beta:** some features are still being tested in Madden. Try new exports on a **test playbook name** first.
-> **Offline only.** Mods made with this app are for offline modes — never use them online.
+> **Beta:** some features are still being tested in game. Try new exports on a **test playbook name** first.
+> **Offline only.** Never use these mods online.
 
 ## Download
-Download **[M27-Play-Designer-win64.zip](../../releases/latest/download/M27-Play-Designer-win64.zip)** (always the newest version — the app keeps itself updated after that), then follow **[INSTALL.md](INSTALL.md)** (one time, about 30 minutes — most of it is FootballEditor's first load).
+Download **[Gridiron-Forge-win64.zip](../../releases/latest/download/Gridiron-Forge-win64.zip)**, then follow **[INSTALL.md](INSTALL.md)**.
 
-The app ships with **no EA game files**: it builds everything from your own copy of Madden 27 (you export the playbooks folder with FootballEditor during setup).
+The app ships with **no EA game files**. It builds everything from your own copy of the game (you export the playbooks folder with FootballEditor once per game).
 
 ## Problems?
 In the app: **Home → Report a problem → Copy**, then open an **[issue](../../issues/new/choose)** and paste it.
 
 ## Not affiliated
-Not made, endorsed or supported by EA, the NFL or the NFLPA. Madden NFL is a trademark of Electronic Arts.
+Not made, endorsed or supported by EA, the NFL, the NFLPA, the NCAA or any school. Madden NFL and EA SPORTS College Football are trademarks of their owners.
